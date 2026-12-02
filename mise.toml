@@ -1,0 +1,5 @@
+[tools]
+go = "latest"
+
+[env]
+NVIM_DISABLE_COPILOT = "1"

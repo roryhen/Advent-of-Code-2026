@@ -29,6 +29,9 @@ go.work.sum
 # env file
 .env
 
+# Personal Advent of Code inputs
+/day*/input.txt
+
 # Editor/IDE
 # .idea/
 # .vscode/
